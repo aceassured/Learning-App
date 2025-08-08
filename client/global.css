@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Learning App Theme
+   * Based on the uploaded design with navy blue primary colors and light backgrounds
+   */
+  :root {
+    --background: 240 8% 95%;
+    --foreground: 220 15% 25%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 25%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 25%;
+
+    --primary: 217 78% 25%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 5% 96%;
+    --secondary-foreground: 220 15% 25%;
+
+    --muted: 240 5% 96%;
+    --muted-foreground: 220 8% 55%;
+
+    --accent: 217 78% 25%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 6% 90%;
+    --input: 240 6% 90%;
+    --ring: 217 78% 25%;
+
+    --radius: 0.75rem;
+
+    /* App specific colors */
+    --app-navy: 217 78% 25%;
+    --app-navy-light: 217 78% 35%;
+    --app-gray: 220 8% 55%;
+    --app-gray-light: 240 5% 96%;
+    --app-success: 142 71% 45%;
+    --app-warning: 48 96% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
